@@ -45,8 +45,8 @@ See [changelogs](https://github.com/ITISFoundation/osparc-simcore/releases)
 
 ## Test assessment: user testing
 - [x] **user-testing**  [TN] (Fri)
-		- no show-stoppers
-		- [ ] need to follow up with non-blocking issues (video) [PC]
+    - no show-stoppers
+    - [ ] need to follow up with non-blocking issues (video) [PC]
 
 ## Releasing 
 - Release has to be done **by at least two people**
